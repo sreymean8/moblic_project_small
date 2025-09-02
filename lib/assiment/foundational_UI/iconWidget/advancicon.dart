@@ -23,7 +23,7 @@ Future<Todo> fetchTodo() async {
   if (response.statusCode == 200) {
     return Todo.fromJson(json.decode(response.body));
   } else {
-    throw Exception('Failed to load todo');
+    throw Exception('Failed to load todo slowlyR');
   }
 }
 
