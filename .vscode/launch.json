@@ -1,15 +1,26 @@
 {
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
-    "version": "0.2.0",
-    "configurations": [
-
-        {
-            "name": "flutter_asswidgets (release mode)",
-            "request": "launch",
-            "type": "dart",
-            "program": "lib/assiment/simple_example/basic_text_display.dart"
-        },
-    ]
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "flutter_asswidgets (release mode)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/assiment/simple_example/basic_text_display.dart"
+    },
+    {
+      "name": "flutter_asswidgets (r8",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/lesson/app_container.dart"
+    }
+    {
+      "name": "showder",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/lesson/shodow.dart"
+    }
+  ]
 }

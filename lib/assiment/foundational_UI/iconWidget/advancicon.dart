@@ -80,7 +80,7 @@ class _AdvancedIconExampleState extends State<AdvancedIconExample> {
                 children: [
                   const Text(
                     'Failed to load todo.',
-                    style: TextStyle(fontSize: 16, color: Colors.red),
+                    style: TextStyle(fontSize: 16, color: Color(0xFFd93327)),
                   ),
                   const SizedBox(height: 10),
                   ElevatedButton(
